@@ -6,4 +6,4 @@ The manual for ChordWorks, a chord and composition device for Ableton Live (Max 
 
 The device: https://maxforlive.com/library/device/18060/chordworks
 
-The plugin (VST3) for Cubase, Nuendo and FL Studio on Mac: https://github.com/VSegenis/chordworks-vst3
+The plugin (VST3) for Mac and Windows: https://github.com/VSegenis/chordworks-vst3
